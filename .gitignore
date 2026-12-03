@@ -1,0 +1,18 @@
+# build outputs
+build/
+gen/
+classes/
+*.apk
+*.apk.idsig
+
+# signing keys - never commit
+*.jks
+*.keystore
+
+# downloaded Shizuku API
+libs/*.aar
+libs/*.jar
+
+# misc
+res.zip
+badging.txt
