@@ -14,9 +14,9 @@ cmd phone set-allowed-network-types-for-users -s <слот> <битовая ма
 
 ## Скриншоты
 
-![Главный экран](docs/screenshot-main.png)
+![Главный экран](docs/screenshot-main.png?v=3)
 
-![Выбор режима](docs/screenshot-dialog.png)
+![Выбор режима](docs/screenshot-dialog.png?v=3)
 
 ## Возможности
 
